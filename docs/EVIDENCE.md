@@ -22,3 +22,8 @@ Real business rows, original workbook files, company and shop identities, source
 Offline checks cover record and grouping counts, net-amount arithmetic, quantities sold, daily grouping, filters, empty selections and rendering of all five views. They do not validate the Excel engine or the original workbook's operational results.
 
 Business outcomes in the README are attributed to the owner's CV, not independently measured from the fictional dataset. The CV does not establish the measurement period, a causal attribution to this workbook alone, or quantified time or monetary savings. The 7-percentage-point and 25% relative reductions are arithmetic derived from its stated return rates.
+
+
+## Owner-reported time saving
+
+Reduced the time required for returns management and automated order planning to one quarter of the previous duration — a 75% reduction. Reported from my own operational use; not independently benchmarked by this fictional demo. Reported by the project owner on 13 December 2026. No timing logs or independent benchmark were supplied for this figure.

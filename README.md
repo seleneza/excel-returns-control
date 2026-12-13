@@ -1,5 +1,11 @@
 # Excel Returns Control
 
+## Operational purpose and my role
+
+**Making returns review and planning easier within the team’s existing tools.**
+
+I built a workflow that consolidates daily exports and makes returns, sales and shop comparisons easier to review. Keeping Excel was an adoption decision: the improvement had to fit the people using it. The reported time saving covers the wider returns-management and automated order-planning workflow, not just the browser preview.
+
 ![Fictional Excel workflow demonstration](screenshots/english-overview.png)
 
 ## Live demonstration
@@ -59,7 +65,7 @@ The shop, day and weekday filters recalculate the comparison locally. No account
 
 ## Business value and limits
 
-The workbook brings recurring information into a consistent review format while keeping the team's familiar interface. This case demonstrates workflow design, data preparation, spreadsheet reporting and adoption-aware implementation. **Reported business outcomes (from my CV):** product returns decreased from **28% to 21% across 10 boutiques**, while revenue grew **15%**, following the development of Excel/Power tracking and analysis tools. The return-rate change is **7 percentage points**, equivalent to a **25% relative reduction**. These are outcomes reported for the broader operational work; the fictional demo does not independently validate them or establish the standalone causal impact of this workbook. No monetary cost savings or time savings are quantified.
+The workbook brings recurring information into a consistent review format while keeping the team's familiar interface. This case demonstrates workflow design, data preparation, spreadsheet reporting and adoption-aware implementation. **Reported business outcomes (from my CV):** product returns decreased from **28% to 21% across 10 boutiques**, while revenue grew **15%**, following the development of Excel/Power tracking and analysis tools. The return-rate change is **7 percentage points**, equivalent to a **25% relative reduction**. These are outcomes reported for the broader operational work; the fictional demo does not independently validate them or establish the standalone causal impact of this workbook. **Reported task-time improvement:** Reduced the time required for returns management and automated order planning to one quarter of the previous duration — a 75% reduction. Reported from my own operational use; not independently benchmarked by this fictional demo. This result covers the combined returns-management and order-planning workflow; the demo illustrates only the inspected workbook components. No monetary cost savings are quantified.
 
 ## Repository contents
 
