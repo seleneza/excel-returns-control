@@ -1,12 +1,20 @@
 # Excel Returns Control
 
+![Fictional Excel workflow demonstration](screenshots/live-demo.png)
+
+## Live demonstration
+
+[Open the interactive demo](https://seleneza.github.io/excel-returns-control/demo.html) · [All case studies](https://github.com/seleneza)
+
+Runs with fictional data; no live accounts or operational systems are connected.
+
 **Turning daily retail exports into a consistent returns review — within a tool the team already used.**
 
 An operations case study built from a real Excel workbook. The original solution combines Power Query, a product-weight lookup, the Excel Data Model, pivot tables and comparison formulas. Excel was retained to fit the team's existing working habits and avoid a disruptive tool change.
 
 [Explore the demo](demo.html) · [Workbook architecture](docs/WORKBOOK.md) · [Evidence and boundaries](docs/EVIDENCE.md)
 
-> All demo records, shop labels, product labels, prices, weights and monetary values are fictional. The browser demo illustrates the inspected workbook's logic; it does not run Excel or Power Query. Download this repository and open `demo.html` in a browser to try it. GitHub's file viewer displays the source, not the interactive page.
+> All demo records, shop labels, product labels, prices, weights and monetary values are fictional. The browser demo illustrates the inspected workbook's logic; it does not run Excel or Power Query. Use the live demo above, or download this repository and open `demo.html` locally.
 
 ## The operational problem
 
