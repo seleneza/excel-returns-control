@@ -51,7 +51,7 @@ The shop, day and weekday filters recalculate the comparison locally. No account
 
 ## Business value and limits
 
-The workbook brings recurring information into a consistent review format while keeping the team's familiar interface. This case demonstrates workflow design, data preparation, spreadsheet reporting and adoption-aware implementation. **No measured time savings, cost reductions or commercial results are claimed.**
+The workbook brings recurring information into a consistent review format while keeping the team's familiar interface. This case demonstrates workflow design, data preparation, spreadsheet reporting and adoption-aware implementation. **Reported business outcomes (from my CV):** product returns decreased from **28% to 21% across 10 boutiques**, while revenue grew **15%**, following the development of Excel/Power tracking and analysis tools. The return-rate change is **7 percentage points**, equivalent to a **25% relative reduction**. These are outcomes reported for the broader operational work; the fictional demo does not independently validate them or establish the standalone causal impact of this workbook. No monetary cost savings or time savings are quantified.
 
 ## Repository contents
 

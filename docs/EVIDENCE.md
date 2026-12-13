@@ -5,6 +5,7 @@
 - One supplied control workbook: worksheet names, headers, cell formulas, pivot definitions and embedded Power Query text.
 - Two supplied daily export workbooks: header layout and shop/product row organisation.
 - The owner's explanation that Excel was retained to accommodate the existing team.
+- The owner's supplied final CV, reporting returns decreasing from 28% to 21% across 10 boutiques alongside 15% revenue growth after developing Excel/Power tracking and analysis tools. The CV itself is excluded from this repository.
 
 The private source files and their locations are not part of this repository. Inspection of stored workbook structure does not establish that its connections are currently available or that a fresh refresh succeeds.
 
@@ -20,4 +21,4 @@ Real business rows, original workbook files, company and shop identities, source
 
 Offline checks cover record and grouping counts, net-amount arithmetic, quantities sold, daily grouping, filters, empty selections and rendering of all five views. They do not validate the Excel engine or the original workbook's operational results.
 
-No financial improvement or measured savings are asserted. The project demonstrates the construction of the workflow and its reporting interface.
+Business outcomes in the README are attributed to the owner's CV, not independently measured from the fictional dataset. The CV does not establish the measurement period, a causal attribution to this workbook alone, or quantified time or monetary savings. The 7-percentage-point and 25% relative reductions are arithmetic derived from its stated return rates.
