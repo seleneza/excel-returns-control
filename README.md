@@ -1,6 +1,6 @@
 # Excel Returns Control
 
-![Fictional Excel workflow demonstration](screenshots/live-demo.png)
+![Fictional Excel workflow demonstration](screenshots/english-overview.png)
 
 ## Live demonstration
 
